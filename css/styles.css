@@ -1,0 +1,122 @@
+
+:root{
+  --navy:#0b1f33; --blue:#1e88e5; --blue2:#0d6efd; --ink:#132238;
+  --muted:#5f6f82; --line:#dce5ee; --soft:#f4f8fb; --white:#fff;
+  --shadow:0 18px 50px rgba(12,35,58,.12); --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.7}
+body.menu-open{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.container{width:min(1180px,calc(100% - 40px));margin:auto}
+.topbar{background:var(--navy);color:#dfeaf5;font-size:.92rem}
+.topbar .container{min-height:40px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.topbar a{color:#fff;text-decoration:none;font-weight:700}
+.header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(15,35,55,.08)}
+.header-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
+.brand-mark{width:42px;height:42px;border-radius:12px;background:var(--navy);display:grid;place-items:center;color:#fff;font-weight:900;font-size:20px;position:relative;overflow:hidden}
+.brand-mark:after{content:"";position:absolute;width:25px;height:13px;border:3px solid #fff;border-bottom-width:4px;border-radius:4px 4px 2px 2px;transform:skew(-8deg);top:14px}
+.brand strong{font-size:1.05rem;line-height:1.05}
+.brand span{display:block;color:var(--muted);font-size:.72rem;font-weight:600;margin-top:3px}
+.desktop-nav{display:flex;align-items:center;gap:7px}
+.desktop-nav a{padding:10px 13px;text-decoration:none;font-weight:700;font-size:.94rem;border-radius:10px}
+.desktop-nav a:hover,.desktop-nav a.active{background:var(--soft);color:var(--blue2)}
+.call-btn{background:var(--blue2)!important;color:#fff!important;padding:11px 16px!important}
+.menu-toggle{display:none;border:0;background:var(--navy);color:#fff;width:46px;height:46px;border-radius:12px;font-size:23px;cursor:pointer}
+.mobile-layer{position:fixed;inset:0;z-index:3000;visibility:hidden;pointer-events:none}
+.mobile-layer.open{visibility:visible;pointer-events:auto}
+.mobile-backdrop{position:absolute;inset:0;background:rgba(4,15,27,.68);opacity:0;transition:opacity .2s}
+.mobile-layer.open .mobile-backdrop{opacity:1}
+.mobile-panel{position:absolute;right:12px;top:12px;bottom:auto;height:calc(100dvh - 24px);max-height:calc(100dvh - 24px);width:min(360px,calc(100vw - 24px));background:#fff;box-shadow:0 25px 70px rgba(0,0,0,.3);border-radius:18px;transform:translateX(110%);transition:transform .25s;display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
+.mobile-layer.open .mobile-panel{transform:translateX(0)}
+.mobile-panel-head{display:flex;align-items:center;justify-content:space-between;padding:18px 18px;border-bottom:1px solid var(--line)}
+.mobile-close{border:0;background:var(--soft);width:42px;height:42px;border-radius:10px;font-size:24px;cursor:pointer}
+.mobile-links{overflow:auto;padding:12px}
+.mobile-links a{display:block;padding:15px 14px;border-radius:12px;text-decoration:none;font-weight:750}
+.mobile-links a:hover{background:var(--soft)}
+.mobile-call{margin:12px;padding:14px;text-align:center;background:var(--blue2);color:#fff;border-radius:12px;text-decoration:none;font-weight:800}
+.hero{position:relative;min-height:560px;display:grid;align-items:center;background:linear-gradient(90deg,rgba(5,21,37,.9) 0%,rgba(5,21,37,.72) 45%,rgba(5,21,37,.2) 100%),url("../images/Auto-Glass-Replacement-in-Los-Angeles-CA.jpg") center/cover}
+.hero.page-west{background-image:linear-gradient(90deg,rgba(5,21,37,.9) 0%,rgba(5,21,37,.7) 45%,rgba(5,21,37,.18) 100%),url("../images/Auto-Glass-Replacement-in-West-Los-Angeles-CA.jpg")}
+.hero.page-lax{background-image:linear-gradient(90deg,rgba(5,21,37,.9) 0%,rgba(5,21,37,.7) 45%,rgba(5,21,37,.18) 100%),url("../images/mobile-auto-glass-replacement.jpg")}
+.hero.contact{background-image:linear-gradient(90deg,rgba(5,21,37,.92),rgba(5,21,37,.5)),url("../images/auto-glass-contact-generated.jpg");min-height:460px}
+.hero-inner{padding:90px 0;color:#fff;max-width:720px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;color:#dff0ff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:6px 11px;border-radius:999px;font-size:.8rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(2.35rem,5vw,4.4rem);line-height:1.08;margin:18px 0 18px;letter-spacing:-.045em}
+.hero p{font-size:1.12rem;max-width:650px;color:#e8f1f8}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 19px;border-radius:12px;text-decoration:none;font-weight:800;border:1px solid transparent}
+.btn-primary{background:var(--blue2);color:#fff}
+.btn-light{background:#fff;color:var(--navy)}
+.btn-outline{border-color:rgba(255,255,255,.4);color:#fff}
+.section{padding:82px 0}
+.section.alt{background:var(--soft)}
+.section-head{max-width:760px;margin-bottom:38px}
+.kicker{color:var(--blue2);font-weight:900;text-transform:uppercase;font-size:.78rem;letter-spacing:.12em}
+.section h2{font-size:clamp(1.9rem,3.2vw,2.8rem);line-height:1.15;letter-spacing:-.03em;margin:9px 0 14px}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;align-items:center}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 10px 35px rgba(12,35,58,.06)}
+.card img{width:100%;height:220px;object-fit:cover}
+.card-body{padding:24px}
+.card h3{margin:0 0 8px;font-size:1.22rem}
+.card p{margin:0;color:var(--muted)}
+.feature-image{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.feature-image img{width:100%;height:100%;min-height:380px;object-fit:cover}
+.prose{color:#44566a}
+.prose p{margin:0 0 18px}
+.prose h2,.prose h3{color:var(--ink);line-height:1.2;margin:32px 0 12px}
+.callout{background:var(--navy);color:#fff;border-radius:24px;padding:42px}
+.callout p{color:#dce8f3}
+.service-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:0;margin:0;list-style:none}
+.service-list li{background:#fff;border:1px solid var(--line);padding:14px 16px;border-radius:12px;font-weight:750}
+.check-list{list-style:none;padding:0;margin:20px 0}
+.check-list li{margin:10px 0;padding-left:28px;position:relative}
+.check-list li:before{content:"✓";position:absolute;left:0;top:0;color:var(--blue2);font-weight:900}
+.coverage{display:flex;flex-wrap:wrap;gap:9px}
+.coverage span{background:#fff;border:1px solid var(--line);padding:8px 12px;border-radius:999px;font-size:.9rem;font-weight:700}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:24px;align-items:start;min-width:0}
+.contact-grid > *{min-width:0}
+.contact-card{padding:28px;background:#fff;border:1px solid var(--line);border-radius:18px}
+.contact-item{display:flex;gap:14px;align-items:flex-start;padding:15px 0;border-bottom:1px solid var(--line)}
+.contact-item:last-child{border:0}
+.quote-form-card{min-width:0;overflow:hidden}
+.quote-iframe-wrap{width:100%;max-width:100%;min-width:0;overflow:hidden}
+.quote-iframe-wrap iframe{display:block;width:100%;max-width:100%;min-width:0;height:1650px;min-height:1650px;border:0;overflow:hidden}
+.contact-icon{width:40px;height:40px;flex:0 0 40px;border-radius:11px;background:#eaf4ff;color:var(--blue2);display:grid;place-items:center;font-weight:900}
+.map-wrap{overflow:hidden;border-radius:18px;box-shadow:var(--shadow);min-height:420px}
+.map-wrap iframe{width:100%;height:100%;min-height:420px;border:0}
+.footer{background:#081827;color:#c5d2df;padding:55px 0 25px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:35px}
+.footer h3{color:#fff;margin-top:0}
+.footer a{text-decoration:none;color:#dbe8f4}
+.footer-links{display:grid;gap:7px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:35px;padding-top:20px;font-size:.88rem;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.breadcrumb{background:var(--soft);padding:12px 0;font-size:.9rem;color:var(--muted)}
+.breadcrumb a{color:var(--blue2);text-decoration:none}
+.notice{padding:14px 16px;background:#eef7ff;border-left:4px solid var(--blue2);border-radius:10px;color:#314b63}
+@media (max-width:900px){
+ .desktop-nav{display:none}.menu-toggle{display:block}
+ .grid-3{grid-template-columns:1fr 1fr}.grid-2,.contact-grid{grid-template-columns:1fr}
+ .quote-iframe-wrap iframe{height:1650px;min-height:1650px}
+ .hero{min-height:520px}.footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+ .container{width:min(100% - 28px,1180px)}
+ .topbar .container{justify-content:center;text-align:center;min-height:36px}
+ .topbar .top-hours{display:none}
+ .header-inner{min-height:70px}.brand strong{font-size:.95rem}
+ .hero,.hero.page-west,.hero.page-lax,.hero.contact{min-height:570px;background-position:center}
+ .hero-inner{padding:70px 0}.hero h1{font-size:2.35rem}.hero p{font-size:1rem}
+ .section{padding:62px 0}.grid-3{grid-template-columns:1fr}.service-list{grid-template-columns:1fr}
+ .card img{height:210px}.feature-image img{min-height:280px}
+ .callout{padding:30px 22px}.footer-grid{grid-template-columns:1fr}
+ .quote-iframe-wrap iframe{height:1650px;min-height:1650px}
+ .footer-bottom{display:block}.footer-bottom span{display:block;margin-top:7px}
+}
+@media (max-width:380px){
+ .brand span{display:none}.hero h1{font-size:2.05rem}.actions .btn{width:100%}
+}

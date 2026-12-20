@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://windshieldreplacement.glass/sitemap.xml

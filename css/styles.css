@@ -40,7 +40,7 @@ a{color:inherit}
 .mobile-call{margin:12px;padding:14px;text-align:center;background:var(--blue2);color:#fff;border-radius:12px;text-decoration:none;font-weight:800}
 .hero{position:relative;min-height:560px;display:grid;align-items:center;background:linear-gradient(90deg,rgba(5,21,37,.9) 0%,rgba(5,21,37,.72) 45%,rgba(5,21,37,.2) 100%),url("../images/Auto-Glass-Replacement-in-Los-Angeles-CA.jpg") center/cover}
 .hero.page-west{background-image:linear-gradient(90deg,rgba(5,21,37,.9) 0%,rgba(5,21,37,.7) 45%,rgba(5,21,37,.18) 100%),url("../images/Auto-Glass-Replacement-in-West-Los-Angeles-CA.jpg")}
-.hero.page-lax{background-image:linear-gradient(90deg,rgba(5,21,37,.9) 0%,rgba(5,21,37,.7) 45%,rgba(5,21,37,.18) 100%),url("../images/windshield-replacement-lax-hero.webp")}
+.hero.page-lax{background-image:linear-gradient(90deg,rgba(5,21,37,.9) 0%,rgba(5,21,37,.7) 45%,rgba(5,21,37,.18) 100%),url("../images/mobile-auto-glass-replacement.jpg")}
 .hero.contact{background-image:linear-gradient(90deg,rgba(5,21,37,.92),rgba(5,21,37,.5)),url("../images/auto-glass-contact-generated.jpg");min-height:460px}
 .hero-inner{padding:90px 0;color:#fff;max-width:720px}
 .eyebrow{display:inline-flex;gap:8px;align-items:center;color:#dff0ff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:6px 11px;border-radius:999px;font-size:.8rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
@@ -51,26 +51,25 @@ a{color:inherit}
 .btn-primary{background:var(--blue2);color:#fff}
 .btn-light{background:#fff;color:var(--navy)}
 .btn-outline{border-color:rgba(255,255,255,.4);color:#fff}
-.section{padding:60px 0}
+.section{padding:82px 0}
 .section.alt{background:var(--soft)}
-.section-head{max-width:760px;margin-bottom:26px}
+.section-head{max-width:760px;margin-bottom:38px}
 .kicker{color:var(--blue2);font-weight:900;text-transform:uppercase;font-size:.78rem;letter-spacing:.12em}
 .section h2{font-size:clamp(1.9rem,3.2vw,2.8rem);line-height:1.15;letter-spacing:-.03em;margin:9px 0 14px}
 .section-head p{color:var(--muted);font-size:1.05rem}
 .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;align-items:stretch}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;align-items:center}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 10px 35px rgba(12,35,58,.06)}
 .card img{width:100%;height:220px;object-fit:cover}
 .card-body{padding:24px}
 .card h3{margin:0 0 8px;font-size:1.22rem}
 .card p{margin:0;color:var(--muted)}
-.feature-image{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);min-height:100%}
+.feature-image{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
 .feature-image img{width:100%;height:100%;min-height:380px;object-fit:cover}
 .prose{color:#44566a}
 .prose p{margin:0 0 18px}
 .prose h2,.prose h3{color:var(--ink);line-height:1.2;margin:32px 0 12px}
-.callout{background:var(--navy);color:#fff;border-radius:24px;padding:36px;display:flex;flex-direction:column;justify-content:center}
-.callout .btn{align-self:flex-start}
+.callout{background:var(--navy);color:#fff;border-radius:24px;padding:42px}
 .callout p{color:#dce8f3}
 .service-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:0;margin:0;list-style:none}
 .service-list li{background:#fff;border:1px solid var(--line);padding:14px 16px;border-radius:12px;font-weight:750}
@@ -112,7 +111,7 @@ a{color:inherit}
  .header-inner{min-height:70px}.brand strong{font-size:.95rem}
  .hero,.hero.page-west,.hero.page-lax,.hero.contact{min-height:570px;background-position:center}
  .hero-inner{padding:70px 0}.hero h1{font-size:2.35rem}.hero p{font-size:1rem}
- .section{padding:46px 0}.grid-3{grid-template-columns:1fr}.service-list{grid-template-columns:1fr}
+ .section{padding:62px 0}.grid-3{grid-template-columns:1fr}.service-list{grid-template-columns:1fr}
  .card img{height:210px}.feature-image img{min-height:280px}
  .callout{padding:30px 22px}.footer-grid{grid-template-columns:1fr}
  .quote-iframe-wrap iframe{height:1650px;min-height:1650px}
